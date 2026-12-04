@@ -1,4 +1,5 @@
 print("Hello, Saratoga")
-print("Hello, Zuigaku")
+print("Hello, Zuigaku. Long time no see!")
 print("Hello, test1")
 print("Nice to see you!")
+print("Hi, test2! GB!")
